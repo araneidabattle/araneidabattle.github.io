@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Araneida Battle</title>
+  <style>
+    :root {
+      --bg: #1e130c;
+      --panel: #332115;
+      --inset: #24160e;
+      --gold: #f5b942;
+      --cream: #f7e9d3;
+      --muted: #c8ad8d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: radial-gradient(circle at top, #3b2416, var(--bg) 65%);
+      color: var(--cream);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    main {
+      width: 100%;
+      max-width: 520px;
+      background: var(--panel);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: 0.02em;
+      color: var(--gold);
+    }
+    p {
+      margin: 0 0 22px;
+      color: var(--muted);
+      line-height: 1.55;
+      font-size: 1rem;
+    }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 13px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    a.btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    a.primary {
+      background: var(--gold);
+      color: var(--bg);
+    }
+    a.secondary {
+      background: var(--inset);
+      color: var(--cream);
+    }
+    footer {
+      margin-top: 22px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Araneida Battle</h1>
+    <p>Collect, gear up, and duel spiders on the Posporo stick in a Filipino-inspired pixel-art RPG.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.araneida.battle.araneida_battle" target="_blank" rel="noopener noreferrer">Get it on Google Play</a>
+      <a class="btn secondary" href="https://sites.google.com/view/araneida-battle-privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+    </div>
+    <footer>
+      <a href="/app-ads.txt">app-ads.txt</a>
+    </footer>
+  </main>
+</body>
+</html>
